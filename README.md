@@ -43,3 +43,4 @@ Express REST API
 SQLite database
       ↓ JSON responses
 React dashboard
+```
