@@ -1,0 +1,25 @@
+# Dependencies
+client/node_modules/
+server/node_modules/
+
+# Production build
+client/dist/
+
+# Local database
+server/*.db
+server/*.db-shm
+server/*.db-wal
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db
